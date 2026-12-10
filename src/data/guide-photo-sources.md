@@ -6,3 +6,4 @@ The `first-window-clean-versus-maintenance-clean` guide uses a different origina
 
 - what-does-a-window-cleaning-quote-usually-include: owner-approved J Piper Cleaning portfolio photograph `wp-content/uploads/2026/08/IMG_8951-768x1024.jpg`, hosted locally as `/images/window-cleaning-quote-property.jpg`. Windows and rooflights on a stone property.
 - how-to-prepare-your-property-for-a-window-cleaner: owner-approved J Piper Cleaning portfolio photograph `wp-content/uploads/2026/08/dov-house-hankerton.jpg`, hosted locally as `/images/prepare-window-cleaning-property.jpg`. Stone country property with driveway and garden.
+- why-access-matters-when-pricing-window-cleaning: [Pexels photograph 7244367 by Olga Lioncat](https://www.pexels.com/photo/residential-house-located-in-countryside-7244367/), [Pexels licence](https://www.pexels.com/license/), local WebP `/images/window-cleaning-access-around-a-property.webp`.
